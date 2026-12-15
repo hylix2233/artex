@@ -1,2 +1,4 @@
+* text=auto eol=lf
+bin/** -text
 *.bat text eol=crlf
 *.sh  text eol=lf
