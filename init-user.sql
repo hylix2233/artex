@@ -1,0 +1,2 @@
+CREATE USER artex WITH PASSWORD 'change-me-please';
+GRANT ALL PRIVILEGES ON DATABASE artex TO artex;
