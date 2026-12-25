@@ -123,6 +123,35 @@ Upstream provides several methods: an install script (`./install.sh`), precompil
 
 ---
 
+## Local deltas (not upstream)
+
+`main` here is upstream `jiwoochris/artex-global` plus adjustments for building
+and running locally. If you only want the clean version, use upstream.
+
+| Delta | Why |
+|---|---|
+| `docker-compose.yml` — `build:` block | compose builds the image locally instead of pulling GHCR |
+| `docker-compose.override.yml` | `host.docker.internal` → `host-gateway`, so a host-side LLM proxy stays reachable from the container |
+| `local/start-local.sh` | Local run path: proxy base URL, model, DSN, then `./artex server` |
+| `local/init-user.sql` | Host Postgres user (`artex`) |
+| `local/audit/2026-12-15.md` | Local build provenance and operational do-nots |
+| `skills/api-recon/SKILL.md` | `mcps:` frontmatter (ScopeSentry, browser) |
+
+To run:
+
+```bash
+cp .env.example .env   # fill in keys
+./local/start-local.sh
+```
+
+Do not `docker compose up` without `--no-build`, do not `docker compose pull`,
+do not `docker image prune -a`. Details and rollback are in
+`local/audit/2026-12-15.md`.
+
+`docker-compose.override.yml` stays at the repo root on purpose: compose only
+loads it automatically from the project directory, and without it the LLM path
+dies with no warning.
+
 ## Configuration
 
 **Database** (`config.json`, or override with the `ARTEX_PG_DSN` environment variable):
