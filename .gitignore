@@ -103,3 +103,8 @@ web/.next/
 *.bak
 
 *.bak
+
+# local/ (khusus mesin ini)
+/local/.env
+/local/*.log
+/local/*.bak
