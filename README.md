@@ -90,11 +90,11 @@ The original (Chinese UI) screens are available in [`README.zh.md`](README.zh.md
 
 > **Prerequisites:** Docker and Docker Compose. The database is **PostgreSQL**, brought up by compose. Exploration requires an **LLM** (`ANTHROPIC_API_KEY` or `OPENAI_API_KEY`; can also be set in the UI).
 
-> **Image:** the `artex` service in `docker-compose.yml` pulls `ghcr.io/jiwoochris/artex-global`, the global-edition image this repository publishes to GitHub Container Registry on every release tag (`v*`). The default tag is `latest` (the most recent release); set `ARTEX_TAG` in `.env` to pin a specific release. Upstream's original image `autumn27/artex` has been taken down from Docker Hub and is no longer used.
+> **Image:** upstream publishes `ghcr.io/jiwoochris/artex-global` on every release tag (`v*`). In this fork the `artex` service carries a `build:` block, so `docker compose up` builds locally and the GHCR tag is only touched when you pass `--no-build` or run `docker compose pull` on purpose. Set `ARTEX_TAG` in `.env` only if you deliberately go back to pulling. Upstream's original image `autumn27/artex` has been taken down from Docker Hub and is no longer used.
 
 ```bash
-git clone https://github.com/jiwoochris/artex-global.git
-cd artex-global
+git clone https://github.com/hylix2233/artex.git
+cd artex
 cp .env.example .env          # set POSTGRES_PASSWORD; ANTHROPIC_API_KEY is optional
 docker compose up -d          # brings up the artex image + postgres together
 # → open http://localhost:8787 (on first visit, set the admin password at /setup)
@@ -434,6 +434,8 @@ This project is provided "AS IS" without any warranty, express or implied. The o
 ---
 
 ## Upstream project
+
+Local build deltas and operational do-nots are documented in [`local/README.md`](local/README.md).
 
 - Upstream repository: [Autumn-27/ARTEX](https://github.com/Autumn-27/ARTEX) (currently unreachable, checked 2026-10)
 - Original README (Chinese): [README.zh.md](README.zh.md)
