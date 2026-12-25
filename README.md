@@ -8,7 +8,7 @@ The UI and generated output default to English, and **can be switched to Korean,
 
 English · [한국어](README.ko.md) · [中文](README.zh.md) · [Español](README.es.md) · [日本語](README.ja.md)
 
-[![ci](https://github.com/jiwoochris/artex-global/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/jiwoochris/artex-global/actions/workflows/ci.yml) [![detections](https://github.com/jiwoochris/artex-global/actions/workflows/detections.yml/badge.svg?branch=main)](https://github.com/jiwoochris/artex-global/actions/workflows/detections.yml) [![web](https://github.com/jiwoochris/artex-global/actions/workflows/web.yml/badge.svg?branch=main)](https://github.com/jiwoochris/artex-global/actions/workflows/web.yml) [![license: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-blue.svg)](LICENSE)
+[![ci](https://github.com/hylix2233/artex/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/hylix2233/artex/actions/workflows/ci.yml) [![detections](https://github.com/hylix2233/artex/actions/workflows/detections.yml/badge.svg?branch=main)](https://github.com/hylix2233/artex/actions/workflows/detections.yml) [![web](https://github.com/hylix2233/artex/actions/workflows/web.yml/badge.svg?branch=main)](https://github.com/hylix2233/artex/actions/workflows/web.yml) [![license: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-blue.svg)](LICENSE)
 
 </div>
 
