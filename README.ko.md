@@ -8,7 +8,7 @@
 
 한국어 · [中文](README.zh.md) · [English](README.md) · [Español](README.es.md) · [日本語](README.ja.md)
 
-[![ci](https://github.com/jiwoochris/artex-global/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/jiwoochris/artex-global/actions/workflows/ci.yml) [![detections](https://github.com/jiwoochris/artex-global/actions/workflows/detections.yml/badge.svg?branch=main)](https://github.com/jiwoochris/artex-global/actions/workflows/detections.yml) [![web](https://github.com/jiwoochris/artex-global/actions/workflows/web.yml/badge.svg?branch=main)](https://github.com/jiwoochris/artex-global/actions/workflows/web.yml) [![license: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-blue.svg)](LICENSE)
+[![ci](https://github.com/hylix2233/artex/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/hylix2233/artex/actions/workflows/ci.yml) [![detections](https://github.com/hylix2233/artex/actions/workflows/detections.yml/badge.svg?branch=main)](https://github.com/hylix2233/artex/actions/workflows/detections.yml) [![web](https://github.com/hylix2233/artex/actions/workflows/web.yml/badge.svg?branch=main)](https://github.com/hylix2233/artex/actions/workflows/web.yml) [![license: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-blue.svg)](LICENSE)
 
 </div>
 
@@ -98,10 +98,11 @@ ARTEX 는 **자신이 소유하거나 서면으로 명시적 허가를 받은 �
 > **사전 요구:** Docker 와 Docker Compose. 데이터베이스는 **PostgreSQL** 이며 compose 가 함께 띄웁니다. 탐색에는 **LLM** 이 필요합니다(`ANTHROPIC_API_KEY` 또는 `OPENAI_API_KEY`, UI 에서도 설정 가능).
 
 > **이미지:** `docker-compose.yml` 의 `artex` 서비스는 이 저장소가 릴리스 태그(`v*`)마다 GitHub Container Registry 에 발행하는 글로벌판 이미지 `ghcr.io/jiwoochris/artex-global` 를 받습니다. 기본 태그는 `latest`(가장 최근 릴리스)이고, `.env` 의 `ARTEX_TAG` 로 특정 릴리스에 고정할 수 있습니다. 원본 저장소의 이미지 `autumn27/artex` 는 Docker Hub 에서 내려가 더는 쓰지 않습니다.
+> 이 포크에서는 artex 에 build: 가 있어 docker compose up 은 로컬에서 빌드하고, GHCR 은 --no-build 나 docker compose pull 일 때만 씁니다.
 
 ```bash
-git clone https://github.com/jiwoochris/artex-global.git
-cd artex-global
+git clone https://github.com/hylix2233/artex.git
+cd artex
 cp .env.example .env          # POSTGRES_PASSWORD 설정, ANTHROPIC_API_KEY 는 선택
 docker compose up -d          # artex 이미지 + postgres 를 함께 기동
 # → http://localhost:8787 접속 (처음 들어가면 /setup 에서 관리자 비밀번호 설정)
@@ -413,6 +414,7 @@ flowchart TB
 ## 원본 프로젝트
 
 - 원본 저장소: [Autumn-27/ARTEX](https://github.com/Autumn-27/ARTEX) (현재 접속 불가, 2026-10 확인)
+- 이 저장소(hylix2233/artex)가 유지 원본입니다. clone 과 빌드는 여기로.
 - 원본 README(중국어): [README.zh.md](README.zh.md)
 - 원본 온라인 데모(중국어 UI): [https://artex-demo.vercel.app/](https://artex-demo.vercel.app/)
 - 에이전트 SDK: [Autumn-27/norma](https://github.com/Autumn-27/norma)

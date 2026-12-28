@@ -8,7 +8,7 @@ La interfaz y la salida generada están en inglés de forma predeterminada y **p
 
 Español · [English](README.md) · [한국어](README.ko.md) · [中文](README.zh.md) · [日本語](README.ja.md)
 
-[![ci](https://github.com/jiwoochris/artex-global/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/jiwoochris/artex-global/actions/workflows/ci.yml) [![detections](https://github.com/jiwoochris/artex-global/actions/workflows/detections.yml/badge.svg?branch=main)](https://github.com/jiwoochris/artex-global/actions/workflows/detections.yml) [![web](https://github.com/jiwoochris/artex-global/actions/workflows/web.yml/badge.svg?branch=main)](https://github.com/jiwoochris/artex-global/actions/workflows/web.yml) [![license: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-blue.svg)](LICENSE)
+[![ci](https://github.com/hylix2233/artex/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/hylix2233/artex/actions/workflows/ci.yml) [![detections](https://github.com/hylix2233/artex/actions/workflows/detections.yml/badge.svg?branch=main)](https://github.com/hylix2233/artex/actions/workflows/detections.yml) [![web](https://github.com/hylix2233/artex/actions/workflows/web.yml/badge.svg?branch=main)](https://github.com/hylix2233/artex/actions/workflows/web.yml) [![license: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-blue.svg)](LICENSE)
 
 </div>
 
@@ -91,10 +91,11 @@ Las pantallas originales (interfaz en chino) están disponibles en [`README.zh.m
 > **Requisitos previos:** Docker y Docker Compose. La base de datos es **PostgreSQL**, levantada por compose. La exploración requiere un **LLM** (`ANTHROPIC_API_KEY` u `OPENAI_API_KEY`; también se puede configurar en la interfaz).
 
 > **Imagen:** el servicio `artex` de `docker-compose.yml` descarga `ghcr.io/jiwoochris/artex-global`, la imagen de la edición global que este repositorio publica en GitHub Container Registry con cada etiqueta de versión (`v*`). La etiqueta predeterminada es `latest` (la versión más reciente); fije `ARTEX_TAG` en `.env` para anclar una versión concreta. La imagen original `autumn27/artex` se ha retirado de Docker Hub y ya no se utiliza.
+> En este fork el servicio artex lleva build:, así que docker compose up construye en local y GHCR solo se usa con --no-build o docker compose pull.
 
 ```bash
-git clone https://github.com/jiwoochris/artex-global.git
-cd artex-global
+git clone https://github.com/hylix2233/artex.git
+cd artex
 cp .env.example .env          # set POSTGRES_PASSWORD; ANTHROPIC_API_KEY is optional
 docker compose up -d          # brings up the artex image + postgres together
 # → open http://localhost:8787 (on first visit, set the admin password at /setup)
@@ -407,6 +408,7 @@ Este proyecto se proporciona "TAL CUAL" (AS IS), sin garantía alguna, expresa o
 ## Proyecto original (upstream)
 
 - Repositorio original: [Autumn-27/ARTEX](https://github.com/Autumn-27/ARTEX) (actualmente inaccesible, comprobado en 2026-10)
+- Este repositorio (hylix2233/artex) es la fuente mantenida; clon y compilación apuntan aquí.
 - README original (chino): [README.zh.md](README.zh.md)
 - Demo en línea original (interfaz en chino): [https://artex-demo.vercel.app/](https://artex-demo.vercel.app/)
 - SDK de agentes: [Autumn-27/norma](https://github.com/Autumn-27/norma)
