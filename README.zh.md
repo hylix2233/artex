@@ -74,8 +74,8 @@ AI 自主渗透测试系统（Go 后端 + Next.js 前端）
 ### 方式一：一键安装脚本（推荐）
 
 ```bash
-git clone https://github.com/Autumn-27/ARTEX.git
-cd ARTEX
+git clone https://github.com/hylix2233/artex.git
+cd artex
 ./install.sh
 ```
 
@@ -89,10 +89,10 @@ cd ARTEX
 ### 方式二：Docker Compose（手动）
 
 ```bash
-git clone https://github.com/Autumn-27/ARTEX.git
-cd ARTEX
+git clone https://github.com/hylix2233/artex.git
+cd artex
 cp .env.example .env          # 填 POSTGRES_PASSWORD、可选 ANTHROPIC_API_KEY
-docker compose up -d          # 拉取 autumn27/artex 镜像 + postgres
+docker compose up -d          # 本地构建镜像 + postgres
 # → http://localhost:8787
 ```
 
@@ -106,6 +106,7 @@ docker compose up -d          # 拉取 autumn27/artex 镜像 + postgres
 ### 方式三：下载预编译二进制（Releases）
 
 到 [Releases](https://github.com/Autumn-27/ARTEX/releases) 下载对应平台的 zip，解压后得到 `artex` + `start.sh`（Windows 为 `start.bat`）+ `skills/` + `config.example.json`：
+> 注：本 fork 仅本地化文档，zip 构建仍来自上游仓库，二进制与上游一致。
 
 ```bash
 cp config.example.json config.json   # 填好 database 连接
@@ -165,7 +166,7 @@ ARTEX_TARGETS=linux/amd64,windows/amd64 ./build.sh --release
 ### 方式二：一键更新脚本
 
 ```bash
-cd ARTEX
+cd artex
 ./update.sh
 ```
 
@@ -177,7 +178,7 @@ cd ARTEX
 ### 方式三：Docker Compose（手动）
 
 ```bash
-cd ARTEX
+cd artex
 git pull                       # 更新 compose / 脚本（可选）
 # 指定版本：在 .env 设 ARTEX_TAG=v0.2.0；不设则用 latest
 docker compose pull artex
