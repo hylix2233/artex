@@ -107,6 +107,7 @@ docker compose up -d          # 本地构建镜像 + postgres
 
 到 [Releases](https://github.com/Autumn-27/ARTEX/releases) 下载对应平台的 zip，解压后得到 `artex` + `start.sh`（Windows 为 `start.bat`）+ `skills/` + `config.example.json`：
 > 注：本 fork 仅本地化文档，zip 构建仍来自上游仓库，二进制与上游一致。
+> 注：本 fork 仅本地化文档，zip 构建仍来自上游仓库，二进制与上游一致。
 
 ```bash
 cp config.example.json config.json   # 填好 database 连接
