@@ -1,6 +1,6 @@
 # local/ — berkas khusus mesin ini
 
-Bukan bagian upstream `jiwoochris/artex-global`. Jangan kirim ke PR upstream.
+Bukan bagian upstream `hylix2233/artex`. Jangan kirim ke PR upstream.
 
 | Berkas | Untuk apa |
 |---|---|

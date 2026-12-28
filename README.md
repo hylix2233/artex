@@ -90,7 +90,7 @@ The original (Chinese UI) screens are available in [`README.zh.md`](README.zh.md
 
 > **Prerequisites:** Docker and Docker Compose. The database is **PostgreSQL**, brought up by compose. Exploration requires an **LLM** (`ANTHROPIC_API_KEY` or `OPENAI_API_KEY`; can also be set in the UI).
 
-> **Image:** upstream publishes `ghcr.io/jiwoochris/artex-global` on every release tag (`v*`). In this fork the `artex` service carries a `build:` block, so `docker compose up` builds locally and the GHCR tag is only touched when you pass `--no-build` or run `docker compose pull` on purpose. Set `ARTEX_TAG` in `.env` only if you deliberately go back to pulling. Upstream's original image `autumn27/artex` has been taken down from Docker Hub and is no longer used.
+> **Image:** upstream publishes `ghcr.io/hylix2233/artex` on every release tag (`v*`). In this fork the `artex` service carries a `build:` block, so `docker compose up` builds locally and the GHCR tag is only touched when you pass `--no-build` or run `docker compose pull` on purpose. Set `ARTEX_TAG` in `.env` only if you deliberately go back to pulling. Upstream's original image `autumn27/artex` has been taken down from Docker Hub and is no longer used.
 
 ```bash
 git clone https://github.com/hylix2233/artex.git
@@ -107,7 +107,7 @@ The image bundles common tools (ripgrep, curl, vim, npm, nmap, and more), and wh
 
 Upstream provides several methods: an install script (`./install.sh`), precompiled binaries (Releases), and a single-binary build from source. The commands and full procedure are collected in the "安装" (Installation) section of [`README.zh.md`](README.zh.md#安装) (in Chinese); the essentials are reproduced below.
 
-- **Install script:** running `./install.sh` detects/installs Docker and then lets you choose "① all-in-Docker" or "② local compile and run." "① all-in-Docker" pulls and starts the same image as the quick start above (`ghcr.io/jiwoochris/artex-global`), while "② local compile and run" builds it yourself the same way as the **single-binary build from source** below.
+- **Install script:** running `./install.sh` detects/installs Docker and then lets you choose "① all-in-Docker" or "② local compile and run." "① all-in-Docker" pulls and starts the same image as the quick start above (`ghcr.io/hylix2233/artex`), while "② local compile and run" builds it yourself the same way as the **single-binary build from source** below.
 - **Single-binary build from source:**
 
   ```bash
@@ -125,7 +125,7 @@ Upstream provides several methods: an install script (`./install.sh`), precompil
 
 ## Local deltas (not upstream)
 
-`main` here is upstream `jiwoochris/artex-global` plus adjustments for building
+`main` here is upstream `hylix2233/artex` plus adjustments for building
 and running locally. If you only want the clean version, use upstream.
 
 | Delta | Why |
