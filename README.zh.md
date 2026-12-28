@@ -105,9 +105,8 @@ docker compose up -d          # 本地构建镜像 + postgres
 
 ### 方式三：下载预编译二进制（Releases）
 
-到 [Releases](https://github.com/Autumn-27/ARTEX/releases) 下载对应平台的 zip，解压后得到 `artex` + `start.sh`（Windows 为 `start.bat`）+ `skills/` + `config.example.json`：
-> 注：本 fork 仅本地化文档，zip 构建仍来自上游仓库，二进制与上游一致。
-> 注：本 fork 仅本地化文档，zip 构建仍来自上游仓库，二进制与上游一致。
+到 [Releases](https://github.com/hylix2233/artex/releases) 下载对应平台的 zip，解压后得到 `artex` + `start.sh`（Windows 为 `start.bat`）+ `skills/` + `config.example.json`：
+> 注：zip 由本 fork 的 release workflow 构建，源码与上游同源。
 
 ```bash
 cp config.example.json config.json   # 填好 database 连接
@@ -189,7 +188,7 @@ docker image prune -f          # 清理旧镜像（可选）
 
 ### 方式四：预编译二进制（Releases）
 
-到 [Releases](https://github.com/Autumn-27/ARTEX/releases) 下载新版本 zip，停掉旧进程后覆盖 `artex` 与 `skills/`（保留你的 `config.json` 与 `data/`），重启即可：
+到 [Releases](https://github.com/hylix2233/artex/releases) 下载新版本 zip，停掉旧进程后覆盖 `artex` 与 `skills/`（保留你的 `config.json` 与 `data/`），重启即可：
 
 ```bash
 cp -r <解压目录>/skills ./ && cp <解压目录>/artex ./
